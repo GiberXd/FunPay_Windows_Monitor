@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+browser_profile/
+config.json
+.env
+*.log
